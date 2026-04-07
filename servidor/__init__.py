@@ -1,0 +1,4 @@
+COMMAND_SIZE = 9
+INT_SIZE = 8
+PORT = 35000
+SERVER_ADDRESS = "localhost"
